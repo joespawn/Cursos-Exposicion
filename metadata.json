@@ -1,0 +1,15 @@
+{
+  "name": "Legado Visual TV",
+  "description": "Plataforma de visualización de cursos y galerías multimedia. Desarrollado por Lic. José Eduardo Reyna M.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "android": {
+    "banner": "https://i.imgur.com/Ft1bkz0.png",
+    "isGame": false,
+    "hardwareAccelerated": true,
+    "versionCode": 1,
+    "versionName": "1.0.0"
+  }
+}
